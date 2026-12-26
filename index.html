@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informasi QRCode</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #FFFFFF;
+      color: #555555;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+    }
+
+    .title {
+      color: #5C739C;
+      font-size: 2.1rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    .survey-link {
+      display: inline-block;
+      color: #5C739C;
+      font-size: 1.05rem;
+      font-weight: 400;
+      text-decoration: none;
+      line-height: 1.5;
+      margin-bottom: 38px;
+      max-width: 400px;
+    }
+
+    .survey-link:hover {
+      text-decoration: underline;
+    }
+
+    .data-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-bottom: 28px;
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #555555;
+      line-height: 1.4;
+    }
+
+    .location {
+      font-size: 0.95rem;
+      font-weight: 400;
+      color: #666666;
+      line-height: 1.65;
+    }
+
+    /* Penyesuaian agar tetap rapi di layar HP kecil */
+    @media (max-width: 480px) {
+      .title {
+        font-size: 1.7rem;
+      }
+      .survey-link {
+        font-size: 0.95rem;
+      }
+      .data-list {
+        font-size: 1.05rem;
+        gap: 15px;
+      }
+      .location {
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">INFORMASI QRCODE</h1>
+
+    <!-- Ganti tanda # dengan link survey jika ada -->
+    <a href="#" class="survey-link">
+      Klik Untuk Mengisi Survey Kepuasan Pengguna Simkah
+    </a>
+
+    <div class="data-list">
+      <div>No. Akta : ***********6003</div>
+      <div>No. Seri: JB</div>
+      <div>No. Perforasi Suami: *****2112</div>
+      <div>No. Perforasi Istri: *****0906</div>
+    </div>
+
+    <p class="location">
+      Provinsi : JAWA BARAT, Kabupaten/Kota : KAB. BEKASI, Kecamatan : KARANGSATRIA
+    </p>
+  </main>
+</body>
+</html>
