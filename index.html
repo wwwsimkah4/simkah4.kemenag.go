@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800&display=swap" rel="stylesheet">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sistem Informasi Manajemen Nikah - Kementrian Agama Republik Indonesia</title>
+  <title>Sistem Informasi Manajemen Nikah - Kementerian Agama Republik Indonesia</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 62'%3E%3Cdefs%3E%3ClinearGradient id='gL' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23F28EB2'/%3E%3Cstop offset='100%25' stop-color='%23F6B89E'/%3E%3C/linearGradient%3E%3ClinearGradient id='gR' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%234EE3B5'/%3E%3Cstop offset='100%25' stop-color='%234FC3F7'/%3E%3C/linearGradient%3E%3ClinearGradient id='gB' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236B8EAE'/%3E%3Cstop offset='100%25' stop-color='%2376DCE0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(38,18) rotate(45)'%3E%3Cpath d='M-1.5,1.5 L-14.5,1.5 A13,13 0 0,0 -14.5,27.5 L-1.5,27.5 Z' fill='url(%23gL)'/%3E%3Cpath d='M1.5,-1.5 L1.5,-14.5 A13,13 0 0,1 27.5,-14.5 L27.5,-1.5 Z' fill='url(%23gR)'/%3E%3Crect x='1.5' y='1.5' width='26' height='26' rx='1' fill='url(%23gB)'/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -17,7 +16,7 @@
       box-sizing: border-box;
     }
 
-      body {
+    body {
       font-family: 'Plus Jakarta Sans', sans-serif;
       background-color: #faf6ee;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M18 13v10M13 18h10' stroke='%23f3f0e9' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
@@ -30,7 +29,7 @@
     }
 
     /* ===== HEADER HIJAU MELENGKUNG ===== */
-.hero {
+    .hero {
       background-color: #1A5C3B;
       background-image:
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='48' fill='none' stroke='rgba(255,255,255,0.045)' stroke-width='1.5'/%3E%3Ccircle cx='60' cy='60' r='34' fill='none' stroke='rgba(255,255,255,0.035)' stroke-width='1.2'/%3E%3C/svg%3E"),
@@ -39,8 +38,6 @@
       background-position: center top, center;
       color: #FFFFFF;
       padding: 36px 24px 68px;
-      border-bottom-left-radius: 50% 28px;
-      border-bottom-right-radius: 50% 28px;
       position: relative;
       overflow: hidden;
       text-align: center;
@@ -66,6 +63,16 @@
       border-radius: 50%;
       bottom: -40px;
       right: -30px;
+    }
+
+    .hero-wave {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      height: 28px;
+      display: block;
+      z-index: 3;
     }
 
     .hero-inner {
@@ -137,7 +144,7 @@
     .container {
       width: 100%;
       max-width: 480px;
-      margin: -34px auto 0;
+      margin: 24px auto 0;
       padding: 0 18px;
       position: relative;
       z-index: 5;
@@ -148,7 +155,6 @@
     }
 
     /* ===== KARTU 1: IDENTITAS DOKUMEN (HIJAU TUA) ===== */
-/* ===== KARTU 1: IDENTITAS DOKUMEN (HIJAU TUA) ===== */
     .card-dark {
       background: linear-gradient(155deg, #1B6441 0%, #144D32 100%);
       color: #FFFFFF;
@@ -257,7 +263,7 @@
     }
 
     /* ===== KARTU PUTIH (WILAYAH, SUAMI, ISTRI, AKAD) ===== */
-      .card-white {
+    .card-white {
       background-color: #FFFFFF;
       border-radius: 22px;
       padding: 0;
@@ -266,7 +272,7 @@
       border: 1px solid rgba(0, 0, 0, 0.04);
     }
 
-      .card-header {
+    .card-header {
       display: flex;
       align-items: center;
       gap: 14px;
@@ -305,7 +311,7 @@
     .text-magenta { color: #8A2C5E; }
     .text-gold { color: #8F6815; }
 
-      .info-row {
+    .info-row {
       padding: 14px 20px;
       border-bottom: 1px solid #F1F5F9;
       display: flex;
@@ -429,7 +435,8 @@
       width: 18px;
       height: 18px;
       flex-shrink: 0;
-    } 
+    }
+
     .kua-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -445,7 +452,6 @@
     .kua-col:last-child {
       border-right: none;
     }
-  
   </style>
 </head>
 <body>
@@ -454,7 +460,7 @@
   <header class="hero">
     <div class="hero-inner">
       <div class="hero-brand">
-          <svg class="hero-logo" viewBox="0 0 76 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg class="hero-logo" viewBox="0 0 76 62" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g transform="translate(38, 18) rotate(45)" fill="#FFFFFF">
             <!-- Lengkung Kiri Atas -->
             <path d="M -1.5,1.5 L -14.5,1.5 A 13,13 0 0,0 -14.5,27.5 L -1.5,27.5 Z"/>
@@ -480,6 +486,11 @@
       <h1 class="hero-title">Informasi Peristiwa Nikah</h1>
       <p class="hero-subtitle">Scan QR Code Autentik — Kementerian Agama RI</p>
     </div>
+
+    <!-- LENGKUNGAN CEKUNG BAWAH HEADER -->
+    <svg class="hero-wave" viewBox="0 0 1440 40" preserveAspectRatio="none">
+      <path d="M0,40 Q720,0 1440,40 L1440,40 L0,40 Z" fill="#faf6ee"></path>
+    </svg>
   </header>
 
   <main class="container">
@@ -559,7 +570,7 @@
       </div>
     </section>
 
-   <!-- KARTU 2: WILAYAH KUA -->
+    <!-- KARTU 2: WILAYAH KUA -->
     <section class="card-white">
       <div class="card-header">
         <div class="icon-box bg-green">
@@ -691,7 +702,7 @@
   <!-- FOOTER -->
   <footer class="footer-info">
     <div class="footer-brand">
-    <svg class="footer-logo" viewBox="0 0 76 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <svg class="footer-logo" viewBox="0 0 76 62" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <!-- Gradasi Kiri Atas (Pink ke Peach) -->
           <linearGradient id="gradLeft" x1="0%" y1="0%" x2="100%" y2="100%">
