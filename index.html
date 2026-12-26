@@ -27,8 +27,13 @@
     }
 
     /* ===== HEADER HIJAU MELENGKUNG ===== */
-    .hero {
-      background: linear-gradient(160deg, #165B3A 0%, #1F6F49 60%, #195E3D 100%);
+.hero {
+      background-color: #1A5C3B;
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='48' fill='none' stroke='rgba(255,255,255,0.045)' stroke-width='1.5'/%3E%3Ccircle cx='60' cy='60' r='34' fill='none' stroke='rgba(255,255,255,0.035)' stroke-width='1.2'/%3E%3C/svg%3E"),
+        linear-gradient(160deg, #165B3A 0%, #1F6F49 60%, #195E3D 100%);
+      background-repeat: repeat, no-repeat;
+      background-position: center top, center;
       color: #FFFFFF;
       padding: 36px 24px 68px;
       border-bottom-left-radius: 50% 28px;
@@ -140,6 +145,7 @@
     }
 
     /* ===== KARTU 1: IDENTITAS DOKUMEN (HIJAU TUA) ===== */
+/* ===== KARTU 1: IDENTITAS DOKUMEN (HIJAU TUA) ===== */
     .card-dark {
       background: linear-gradient(155deg, #1B6441 0%, #144D32 100%);
       color: #FFFFFF;
@@ -148,6 +154,18 @@
       box-shadow: 0 12px 28px rgba(20, 77, 50, 0.22);
       position: relative;
       overflow: hidden;
+    }
+
+    .card-dark::before {
+      content: "";
+      position: absolute;
+      width: 170px;
+      height: 170px;
+      background: rgba(255, 255, 255, 0.055);
+      border-radius: 50%;
+      top: -42px;
+      right: -36px;
+      pointer-events: none;
     }
 
     .card-dark::after {
@@ -236,21 +254,23 @@
     }
 
     /* ===== KARTU PUTIH (WILAYAH, SUAMI, ISTRI, AKAD) ===== */
-    .card-white {
+      .card-white {
       background-color: #FFFFFF;
       border-radius: 22px;
-      padding: 20px;
+      padding: 0;
+      overflow: hidden;
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
       border: 1px solid rgba(0, 0, 0, 0.04);
     }
 
-    .card-header {
+      .card-header {
       display: flex;
       align-items: center;
       gap: 14px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid #F1F5F9;
-      margin-bottom: 4px;
+      padding: 18px 20px;
+      background-color: #fbfcfb;
+      border-bottom: 1px solid #EEF0F2;
+      margin-bottom: 0;
     }
 
     .icon-box {
@@ -282,8 +302,8 @@
     .text-magenta { color: #8A2C5E; }
     .text-gold { color: #8F6815; }
 
-    .info-row {
-      padding: 14px 0;
+      .info-row {
+      padding: 14px 20px;
       border-bottom: 1px solid #F1F5F9;
       display: flex;
       align-items: flex-start;
@@ -406,7 +426,23 @@
       width: 18px;
       height: 18px;
       flex-shrink: 0;
+    } 
+    .kua-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 20px 12px;
+      text-align: center;
     }
+
+    .kua-col {
+      padding: 0 10px;
+      border-right: 1px solid #E5E7EB;
+    }
+
+    .kua-col:last-child {
+      border-right: none;
+    }
+  
   </style>
 </head>
 <body>
@@ -520,7 +556,7 @@
       </div>
     </section>
 
-    <!-- KARTU 2: WILAYAH KUA -->
+   <!-- KARTU 2: WILAYAH KUA -->
     <section class="card-white">
       <div class="card-header">
         <div class="icon-box bg-green">
@@ -531,17 +567,19 @@
         <h2 class="card-title text-green">Wilayah KUA</h2>
       </div>
 
-      <div class="info-row no-dot">
-        <div class="info-label">Provinsi</div>
-        <div class="info-value info-value-green">JAWA BARAT</div>
-      </div>
-      <div class="info-row no-dot">
-        <div class="info-label">Kabupaten/Kota</div>
-        <div class="info-value info-value-green">KAB BEKASI</div>
-      </div>
-      <div class="info-row no-dot">
-        <div class="info-label">Kecamatan</div>
-        <div class="info-value info-value-green">TAMBUN UTARA</div>
+      <div class="kua-grid">
+        <div class="kua-col">
+          <div class="info-label">Provinsi</div>
+          <div class="info-value info-value-green">JAWA BARAT</div>
+        </div>
+        <div class="kua-col">
+          <div class="info-label">Kabupaten/Kota</div>
+          <div class="info-value info-value-green">KAB BEKASI</div>
+        </div>
+        <div class="kua-col">
+          <div class="info-label">Kecamatan</div>
+          <div class="info-value info-value-green">TAMBUN UTARA</div>
+        </div>
       </div>
     </section>
 
