@@ -16,8 +16,8 @@
 
       body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #FAF9F2;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M18 13v10M13 18h10' stroke='%23E5E3D8' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-color: #faf6ee;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M18 13v10M13 18h10' stroke='%23f3f0e9' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
       background-repeat: repeat;
       color: #1F2937;
       min-height: 100vh;
@@ -415,9 +415,15 @@
   <header class="hero">
     <div class="hero-inner">
       <div class="hero-brand">
-        <svg class="hero-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M32 54L12 34C6 28 6 18 12 12C17 7 25 7 30 12L32 14L34 12C39 7 47 7 52 12C58 18 58 28 52 34L32 54Z" fill="white"/>
-          <path d="M32 14L22 24L32 34L42 24L32 14Z" fill="#185D3C" fill-opacity="0.25"/>
+          <svg class="hero-logo" viewBox="0 0 76 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(38, 18) rotate(45)" fill="#FFFFFF">
+            <!-- Lengkung Kiri Atas -->
+            <path d="M -1.5,1.5 L -14.5,1.5 A 13,13 0 0,0 -14.5,27.5 L -1.5,27.5 Z"/>
+            <!-- Lengkung Kanan Atas -->
+            <path d="M 1.5,-1.5 L 1.5,-14.5 A 13,13 0 0,1 27.5,-14.5 L 27.5,-1.5 Z"/>
+            <!-- Belah Ketupat Bawah -->
+            <rect x="1.5" y="1.5" width="26" height="26" rx="1"/>
+          </g>
         </svg>
         <div>
           <div class="hero-agency">KEMENTERIAN AGAMA RI</div>
@@ -644,10 +650,32 @@
   <!-- FOOTER -->
   <footer class="footer-info">
     <div class="footer-brand">
-      <svg class="footer-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M32 54L12 34C6 28 6 18 12 12C17 7 25 7 30 12L32 14L32 54Z" fill="#B2DFDB"/>
-        <path d="M32 54L52 34C58 28 58 18 52 12C47 7 39 7 34 12L32 14L32 54Z" fill="#26A69A"/>
-        <path d="M12 12C17 7 25 7 30 12L32 14L22 24L12 12Z" fill="#F48FB1"/>
+    <svg class="footer-logo" viewBox="0 0 76 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- Gradasi Kiri Atas (Pink ke Peach) -->
+          <linearGradient id="gradLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#F28EB2"/>
+            <stop offset="100%" stop-color="#F6B89E"/>
+          </linearGradient>
+          <!-- Gradasi Kanan Atas (Hijau Mint ke Biru Muda) -->
+          <linearGradient id="gradRight" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#4EE3B5"/>
+            <stop offset="100%" stop-color="#4FC3F7"/>
+          </linearGradient>
+          <!-- Gradasi Bawah (Biru Keunguan ke Biru Muda) -->
+          <linearGradient id="gradBottom" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#6B8EAE"/>
+            <stop offset="100%" stop-color="#76DCE0"/>
+          </linearGradient>
+        </defs>
+        <g transform="translate(38, 18) rotate(45)">
+          <!-- Lengkung Kiri Atas -->
+          <path d="M -1.5,1.5 L -14.5,1.5 A 13,13 0 0,0 -14.5,27.5 L -1.5,27.5 Z" fill="url(#gradLeft)"/>
+          <!-- Lengkung Kanan Atas -->
+          <path d="M 1.5,-1.5 L 1.5,-14.5 A 13,13 0 0,1 27.5,-14.5 L 27.5,-1.5 Z" fill="url(#gradRight)"/>
+          <!-- Belah Ketupat Bawah -->
+          <rect x="1.5" y="1.5" width="26" height="26" rx="1" fill="url(#gradBottom)"/>
+        </g>
       </svg>
       <span>SIMKAH — Sistem Informasi Manajemen Nikah</span>
     </div>
